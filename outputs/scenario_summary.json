@@ -1,0 +1,105 @@
+{
+  "var_margin_per_order_today": 48.71,
+  "blended_fee_today": 11.58,
+  "var_margin_per_order_at_fee25": 62.13,
+  "control_repeat_rate_pct": 83.26,
+  "demand_at_fee25_8wk": 27305,
+  "breakeven_orders_per_night_16stores": 592,
+  "current_orders_per_night": 524.0,
+  "forecast_orders_per_night": 480.0,
+  "best_scenario": "S2 Rs 25 + consolidate GGN/HYD to 2 stores (12 stores)",
+  "scenarios": [
+    {
+      "scenario": "S0 status quo (free for half, 16 stores)",
+      "night_orders_8wk": 29343,
+      "stores": 16,
+      "variable_margin_rs": 1429287,
+      "fixed_store_cost_rs": 2060800,
+      "contribution_margin_rs": -631513,
+      "margin_per_order_rs": -21.52,
+      "assumption": "observed since launch: 29,343 night orders, blended fee Rs 11.57, fixed cost Rs 2.06M"
+    },
+    {
+      "scenario": "S1 charge Rs 25 for all (16 stores)",
+      "night_orders_8wk": 27305,
+      "stores": 16,
+      "variable_margin_rs": 1696538,
+      "fixed_store_cost_rs": 2060800,
+      "contribution_margin_rs": -364262,
+      "margin_per_order_rs": -13.34,
+      "assumption": "demand = control behaviour (0.650 night orders/user) scaled to all 42,000 users; variable margin Rs 62.14/order at the Rs 25 fee"
+    },
+    {
+      "scenario": "S2 Rs 25 + consolidate GGN/HYD to 2 stores (12 stores)",
+      "night_orders_8wk": 27305,
+      "stores": 12,
+      "variable_margin_rs": 1696959,
+      "fixed_store_cost_rs": 1545600,
+      "contribution_margin_rs": 151359,
+      "margin_per_order_rs": 5.54,
+      "assumption": "same demand as S1; Gurugram & Hyderabad run 2 night stores each -> their utilisation doubles to ~Bengaluru levels, fixed cost drops 25%"
+    },
+    {
+      "scenario": "S3 exit night in GGN/HYD, keep BLR/BOM at Rs 25 (8 stores)",
+      "night_orders_8wk": 17678,
+      "stores": 8,
+      "variable_margin_rs": 1099161,
+      "fixed_store_cost_rs": 1030400,
+      "contribution_margin_rs": 68761,
+      "margin_per_order_rs": 3.89,
+      "assumption": "night delivery only in Bengaluru & Mumbai; GGN/HYD lose night service entirely"
+    },
+    {
+      "scenario": "S4 shut night delivery everywhere",
+      "night_orders_8wk": 0,
+      "stores": 0,
+      "variable_margin_rs": 0,
+      "fixed_store_cost_rs": 0,
+      "contribution_margin_rs": 0,
+      "margin_per_order_rs": 0.0,
+      "assumption": "night CM goes to zero; the day business is unaffected (day margin +Rs 97.17/order)"
+    }
+  ],
+  "city_utilisation": [
+    {
+      "city": "Bengaluru",
+      "night_orders": 10070,
+      "night_stores": 4.0,
+      "orders_per_store_night": 44.96,
+      "var_margin_per_order_25": 62.81,
+      "breakeven_orders_per_store_night": 36.62,
+      "margin_per_order_4stores_fee25": 11.65,
+      "margin_per_order_2stores_fee25": 37.23
+    },
+    {
+      "city": "Mumbai",
+      "night_orders": 8973,
+      "night_stores": 4.0,
+      "orders_per_store_night": 40.06,
+      "var_margin_per_order_25": 61.43,
+      "breakeven_orders_per_store_night": 37.44,
+      "margin_per_order_4stores_fee25": 4.01,
+      "margin_per_order_2stores_fee25": 32.72
+    },
+    {
+      "city": "Gurugram",
+      "night_orders": 5239,
+      "night_stores": 4.0,
+      "orders_per_store_night": 23.39,
+      "var_margin_per_order_25": 61.11,
+      "breakeven_orders_per_store_night": 37.64,
+      "margin_per_order_4stores_fee25": -37.23,
+      "margin_per_order_2stores_fee25": 11.94
+    },
+    {
+      "city": "Hyderabad",
+      "night_orders": 5061,
+      "night_stores": 4.0,
+      "orders_per_store_night": 22.59,
+      "var_margin_per_order_25": 63.08,
+      "breakeven_orders_per_store_night": 36.46,
+      "margin_per_order_4stores_fee25": -38.72,
+      "margin_per_order_2stores_fee25": 12.18
+    }
+  ]
+}

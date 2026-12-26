@@ -1,0 +1,3 @@
+band,orders,margin_per_order_before_store_cost,margin_per_order_after_store_cost,margin_per_order_refund_adjusted
+night,29343,48.71,-21.52,-34.44
+day,144383,97.17,97.17,86.76

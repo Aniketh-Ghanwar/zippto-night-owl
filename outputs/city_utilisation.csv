@@ -1,0 +1,5 @@
+city,night_orders,night_stores,orders_per_store_night,var_margin_per_order_25,breakeven_orders_per_store_night,margin_per_order_4stores_fee25,margin_per_order_2stores_fee25
+Bengaluru,10070,4.0,44.96,62.81,36.62,11.65,37.23
+Mumbai,8973,4.0,40.06,61.43,37.44,4.01,32.72
+Gurugram,5239,4.0,23.39,61.11,37.64,-37.23,11.94
+Hyderabad,5061,4.0,22.59,63.08,36.46,-38.72,12.18

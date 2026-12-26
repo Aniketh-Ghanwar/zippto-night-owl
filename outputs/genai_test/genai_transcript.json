@@ -1,0 +1,24 @@
+[
+  {
+    "question": "What was the average contribution margin per delivered order for night orders versus day orders, across all cities and the whole period?",
+    "endpoint": "http://127.0.0.1:8622/v1",
+    "model": "glm-4-plus",
+    "timestamp": "2026-12-26T19:38:34",
+    "llm_latency_s": 2.9,
+    "raw_model_output": "",
+    "stage": "generate",
+    "error": "API call failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8622/v1/chat/completions",
+    "verdict": "FAIL"
+  },
+  {
+    "question": "How many night orders were delivered per city since the night launch (the since_launch flag)?",
+    "endpoint": "http://127.0.0.1:8622/v1",
+    "model": "glm-4-plus",
+    "timestamp": "2026-12-26T19:38:37",
+    "llm_latency_s": 0.1,
+    "raw_model_output": "",
+    "stage": "generate",
+    "error": "API call failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8622/v1/chat/completions",
+    "verdict": "FAIL"
+  }
+]

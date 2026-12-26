@@ -1,0 +1,6 @@
+scenario,night_orders_8wk,stores,variable_margin_rs,fixed_store_cost_rs,contribution_margin_rs,margin_per_order_rs,assumption
+"S0 status quo (free for half, 16 stores)",29343,16,1429287,2060800,-631513,-21.52,"observed since launch: 29,343 night orders, blended fee Rs 11.57, fixed cost Rs 2.06M"
+S1 charge Rs 25 for all (16 stores),27305,16,1696538,2060800,-364262,-13.34,"demand = control behaviour (0.650 night orders/user) scaled to all 42,000 users; variable margin Rs 62.14/order at the Rs 25 fee"
+S2 Rs 25 + consolidate GGN/HYD to 2 stores (12 stores),27305,12,1696959,1545600,151359,5.54,"same demand as S1; Gurugram & Hyderabad run 2 night stores each -> their utilisation doubles to ~Bengaluru levels, fixed cost drops 25%"
+"S3 exit night in GGN/HYD, keep BLR/BOM at Rs 25 (8 stores)",17678,8,1099161,1030400,68761,3.89,night delivery only in Bengaluru & Mumbai; GGN/HYD lose night service entirely
+S4 shut night delivery everywhere,0,0,0,0,0,0.0,night CM goes to zero; the day business is unaffected (day margin +Rs 97.17/order)

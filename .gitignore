@@ -1,0 +1,18 @@
+# raw data is downloaded from the brief's link, not committed (38 MB)
+data/raw/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# report build artifacts (rebuilt by report/src/build_report.py)
+report/src/build/
+.z-ai-config
+.env

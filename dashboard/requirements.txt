@@ -1,0 +1,10 @@
+# Dashboard-only subset (the root requirements.txt is the full environment;
+# Streamlit Cloud installs from the root file).
+streamlit>=1.36
+duckdb>=1.0
+pandas>=2.0
+pyarrow>=14.0
+numpy>=1.26
+plotly>=5.20
+requests>=2.31
+sqlglot>=26.0

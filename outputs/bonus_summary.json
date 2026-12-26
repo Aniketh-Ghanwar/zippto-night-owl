@@ -1,0 +1,22 @@
+{
+  "spillover": {
+    "day_orders_per_user_treatment": 3.4539292823964356,
+    "day_orders_per_user_control": 3.421299397186872,
+    "spillover_p": 0.27517003059027645,
+    "night_active_day_orders_per_user": 3.4391168599464765,
+    "day_only_day_orders_per_user": 3.437303221118915
+  },
+  "forecast": {
+    "nights_of_history": 56,
+    "holdout_mae": 23.596209912536416,
+    "holdout_mape_pct": 4.613603313965132,
+    "history_avg_night_orders": 523.9821428571429,
+    "forecast_avg_night_orders": 479.74744897959226,
+    "forecast_total_4wk": 13432.928571428583,
+    "forecast_total_lo": 12034.03586799013,
+    "forecast_total_hi": 14831.821274867028,
+    "breakeven_orders_per_night": 755.4916854855265,
+    "trend_slope_per_night": -1.053206997084535,
+    "sigma": 25.49002739501548
+  }
+}

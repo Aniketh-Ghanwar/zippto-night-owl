@@ -1,0 +1,13 @@
+# Full environment for the Zippto Night Owl analysis repo.
+# Streamlit Community Cloud installs from THIS root file, so it lists everything:
+# analysis stack (01-07) + dashboard stack (dashboard/app.py).
+pandas>=2.0
+duckdb>=1.0
+pyarrow>=14.0
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+streamlit>=1.36
+plotly>=5.20
+requests>=2.31
+sqlglot>=26.0

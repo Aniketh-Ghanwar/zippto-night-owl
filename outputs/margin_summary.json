@@ -1,0 +1,36 @@
+{
+  "night": {
+    "orders": 29343,
+    "gmv": 13940154.26,
+    "discounts": 318078.94,
+    "goods_profit": 2996856.57,
+    "fee_revenue": 339725.0,
+    "net_revenue": 3336581.57,
+    "rider": 1701894.0,
+    "packaging": 205401.0,
+    "store_cost": 2060800.0,
+    "contribution_margin": -631513.43,
+    "margin_per_order": -21.52,
+    "aov": 475.08
+  },
+  "day": {
+    "orders": 144383,
+    "gmv": 83063651.18,
+    "discounts": 1693106.82,
+    "goods_profit": 17901519.76,
+    "fee_revenue": 2165745.0,
+    "net_revenue": 20067264.76,
+    "rider": 5026270.0,
+    "packaging": 1010681.0,
+    "store_cost": 0.0,
+    "contribution_margin": 14030313.76,
+    "margin_per_order": 97.17,
+    "aov": 575.3
+  },
+  "worst_night_city": {
+    "city": "Hyderabad",
+    "margin_per_order": -52.14
+  },
+  "night_store_cost_per_order": 70.23,
+  "night_store_cost_total": 2060800.0
+}

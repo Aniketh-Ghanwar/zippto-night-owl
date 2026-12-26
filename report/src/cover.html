@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    @page { size: 794px 1123px; margin: 0; }
+    :root {
+      /* cascade palette (seed 1, hue 150) */
+      --c-bg: #ffffff;
+      --c-accent: #248e59;
+      --c-text: #171a18;
+      --c-muted: #7a847f;
+      --c-mid: #445c50;
+      --c-border: #c2d9ce;
+    }
+    html, body {
+      margin: 0; padding: 0;
+      width: 794px; height: 1123px;
+      background: var(--c-bg);
+      color: var(--c-text);
+      font-family: 'Inter', 'Noto Sans SC', sans-serif;
+    }
+    @media screen {
+      html { height: auto; display: flex; justify-content: center; min-height: 100vh; background: #e8e8e8; }
+      body { transform-origin: top center; scale: min(1, calc(100vw / 794), calc(100vh / 1123)); margin: 0 auto; box-shadow: 0 0 60px rgba(0,0,0,0.15); }
+    }
+    .cover { width: 794px; height: 1123px; position: relative; border: none; outline: none; box-shadow: none; }
+
+    /* Layer 1 - background grid (primary at 2% opacity), clipped */
+    .layer-1 {
+      position: absolute; inset: 0; overflow: hidden; z-index: 1;
+      background-image:
+        linear-gradient(to right, rgba(36, 142, 89, 0.05) 0.5px, transparent 0.5px),
+        linear-gradient(to bottom, rgba(36, 142, 89, 0.05) 0.5px, transparent 0.5px);
+      background-size: 50px 50px;
+    }
+
+    /* Layer 2 - the ultra-thick left anchor line */
+    .layer-2 { position: absolute; inset: 0; z-index: 2; }
+    .anchor-line {
+      position: absolute;
+      left: 95px;              /* 0.12 * W */
+      top: 140px;
+      bottom: 63px;            /* ends ~1U below the footer text */
+      width: 8px;
+      background: var(--c-accent);
+    }
+
+    /* Layer 3 - content, offset from the thick line */
+    .layer-3 { position: absolute; inset: 0; z-index: 3; }
+    .kicker {
+      position: absolute; left: 155px; top: 168px;   /* 0.15 * H */
+      font-size: 16pt; font-weight: 400;
+      letter-spacing: 3px; text-transform: uppercase;
+      color: var(--c-text); opacity: 0.6;
+      max-width: 560px;
+    }
+    .hero {
+      position: absolute; left: 155px; top: 300px;   /* just below 0.27 * H */
+      font-size: 44pt; font-weight: 900; line-height: 1.15;
+      color: var(--c-text);
+      max-width: 580px;
+    }
+    .hero .accent-word { color: var(--c-accent); }
+    .summary {
+      position: absolute; left: 155px; top: 562px;   /* 0.50 * H */
+      font-size: 16pt; font-weight: 400; line-height: 1.6;
+      color: var(--c-text); opacity: 0.85;
+      max-width: 476px;                               /* 0.6 * W */
+    }
+    .meta {
+      position: absolute; left: 155px; top: 842px;   /* 0.75 * H */
+      font-size: 17pt; font-weight: 400; line-height: 1.5;
+      color: var(--c-text);
+    }
+    .meta .muted { color: var(--c-muted); }
+    .footer {
+      position: absolute; left: 155px; top: 1010px;
+      font-size: 16pt; font-weight: 400;
+      letter-spacing: 3px; text-transform: uppercase;
+      color: var(--c-text); opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="cover">
+    <div class="layer-1"></div>
+    <div class="layer-2"><div class="anchor-line"></div></div>
+    <div class="layer-3">
+      <div class="kicker">Zippto Night Owl &middot; Analyst Build</div>
+      <div class="hero">Are late-night orders<br>making <span class="accent-word">or losing</span><br>money?</div>
+      <div class="summary">
+        Night delivery (00:00&ndash;04:00 IST) launched 28 September 2026 in four cities.
+        This report cleans 340,249 raw order rows, answers the 12 business questions,
+        prices the unit economics of every night order, and reads the free-delivery
+        experiment honestly &mdash; including where the analysis was initially wrong.
+      </div>
+      <div class="meta">
+        316,981 delivered orders &middot; 29,343 at night &middot; 56 nights<br>
+        <span class="muted">16 weeks &middot; Bengaluru &middot; Mumbai &middot; Gurugram &middot; Hyderabad</span>
+      </div>
+      <div class="footer">December 2026 &middot; DuckDB &middot; Python &middot; Streamlit</div>
+    </div>
+  </div>
+</body>
+</html>

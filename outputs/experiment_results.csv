@@ -1,0 +1,20 @@
+section,metric,control,treatment,diff,ci_low,ci_high,p_value,test,note
+A. randomisation,assigned users (SRM check vs 50/50),20902,21098,196.0,,,0.33888,chi-square goodness of fit,p > 0.05 means the 50/50 split is consistent with design
+A. randomisation,city mix (4 cities),see note,see note,0.0,,,0.49249,chi-square on 2x4 table,p = 0.492
+A. randomisation,signup month mix,see note,see note,0.0,,,0.08917,chi-square on 2x18 table,p = 0.089
+A. randomisation,pre-launch orders per user,3.5009,3.4982,-0.0027,,,0.92888,Welch t (+ MW U),
+A. randomisation,pre-launch GMV per user,2022.8179,2014.5998,-8.2181,,,0.65258,Welch t,
+A. randomisation,pre-launch AOV (aggregate),577.8058,575.9041,-1.9017,,,,descriptive,
+B. integrity,control: night orders with fee as designed,,,100.0,,,,,"13,589 of 13,589"
+B. integrity,free_delivery: night orders with fee as designed,,,100.0,,,,,"15,754 of 15,754"
+C. effects,night conversion (share of users with >=1 night order),21.175,21.5281,0.3531,-0.4307,1.1369,0.37728,two-proportion z-test,
+C. effects,night orders per assigned user,0.6501,0.7467,0.0966,0.0668,0.1264,0.0,Welch t + Mann-Whitney U + bootstrap CI,relative lift +14.9%
+C. effects,night AOV (aggregate over night orders),474.5427,475.5359,0.9932,,,,descriptive,
+C. effects,day orders per assigned user (spillover),3.4213,3.4539,0.0326,-0.0225,0.0895,0.27517,Welch t + bootstrap CI,
+C. effects,total orders per assigned user,4.0714,4.2006,0.1292,0.062,0.1946,,bootstrap CI,
+C. effects,night cancellation rate,3.9307,4.2368,0.0,,,,descriptive,
+C. effects,night variable margin per assigned user (Rs),40.2984,27.8211,-12.4774,-14.2027,-10.8661,0.0,Welch t + bootstrap CI,net revenue - rider - packaging; fixed night store cost is the same pool for both groups
+C. effects,total variable margin per assigned user (Rs),371.8357,364.3706,-7.465,-14.2253,-1.4292,0.02035,Welch t + bootstrap CI,"night + day, since launch"
+C. effects,night orders per ACTIVE night user (frequency),3.0703,3.4685,0.3982,,,,descriptive,"lift comes from frequency, not conversion (see conversion row)"
+D. novelty,lift weeks 9-10 (per-user rates pooled),0,0,31.895,,,,pooled weekly rates,
+D. novelty,lift weeks 15-16 (per-user rates pooled),0,0,3.665,,,,pooled weekly rates,lift shrinking over time = novelty effect; stable = durable behaviour change

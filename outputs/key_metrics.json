@@ -1,0 +1,15 @@
+{
+  "q01_delivered_orders": 316981,
+  "q03_night_share_pct": 16.89,
+  "q03_night_orders": 29343,
+  "q03_orders_since_launch": 173726,
+  "q06_night_margin_per_order": -21.52,
+  "q06_day_margin_per_order": 97.17,
+  "q06_night_total_margin": -631513.43,
+  "q06_day_total_margin": 14030313.76,
+  "q07_worst_city": "Hyderabad",
+  "q07_worst_city_margin": -52.14,
+  "q12_treatment_rate": 0.7467,
+  "q12_control_rate": 0.6501,
+  "q12_lift_pct": 14.859252422704202
+}

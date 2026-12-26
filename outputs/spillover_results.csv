@@ -1,0 +1,7 @@
+view,metric,control,treatment,diff,ci95,p,note
+causal (experiment),day orders per user since launch,3.421,3.454,0.033,"[-0.020, 0.083]",0.275,
+causal (experiment),day GMV per user since launch (Rs),1964.0,1991.0,27.0,,,
+causal (experiment),"day AOV (aggregate, Rs)",574.03,576.54,2.51,,,
+descriptive (selection-biased),day orders per user since launch,3.437,3.439,0.002,,,"night-active users order more in the day too, but heavier users self-select into night"
+pre/post (descriptive),"day orders per week, night_active=0",0.447,0.452,0.005,,,
+pre/post (descriptive),"day orders per week, night_active=1",0.431,0.429,-0.002,,,
